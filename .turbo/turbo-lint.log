@@ -1,0 +1,120 @@
+
+> @venue/attendee-mobile@1.0.0 lint
+> eslint src
+
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\components\AuthErrorDisplay.tsx
+  57:31  error  Arrow function has a complexity of 11. Maximum allowed is 10  complexity
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\components\ErrorBoundary.tsx
+  33:5  warning  Unexpected console statement  no-console
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\components\Map\StadiumFloorPlan.tsx
+  61:18  error  Arrow function has a complexity of 14. Maximum allowed is 10  complexity
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\EventDashboardScreen.tsx
+  426:1  error  File has too many lines (504). Maximum allowed is 400  max-lines
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\EventInfoScreen.tsx
+  424:1  error  File has too many lines (450). Maximum allowed is 400  max-lines
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\HomeScreen.tsx
+  419:1  error  File has too many lines (426). Maximum allowed is 400  max-lines
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Home\components\DestinationGrid.tsx
+  12:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Home\components\NavigationUI.tsx
+  8:16  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Home\components\TransportSelector.tsx
+  42:62  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Map\components\IndoorMapView.tsx
+   4:3   error  'GestureHandlerRootView' is defined but never used  @typescript-eslint/no-unused-vars
+   8:8   error  'Svg' is defined but never used                     @typescript-eslint/no-unused-vars
+  16:10  error  Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+  17:16  error  Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+  23:12  error  Unexpected any. Specify a different type            @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Map\components\JourneyPanel.tsx
+   9:16  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  10:25  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  13:18  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Map\components\MapToggleBar.tsx
+  15:58  error  Arrow function has a complexity of 11. Maximum allowed is 10  complexity
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Map\components\OutdoorMapView.tsx
+   7:14  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+   8:13  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+   9:15  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  12:18  error    A `require()` style import is forbidden                                                                              @typescript-eslint/no-require-imports
+  17:5   warning  Unexpected console statement                                                                                         no-console
+  22:18  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  23:15  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  24:18  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  25:16  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  26:16  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  28:12  error    Unexpected any. Specify a different type                                                                             @typescript-eslint/no-explicit-any
+  47:11  error    Use "@ts-expect-error" instead of "@ts-ignore", as "@ts-ignore" will do nothing if the following line is error-free  @typescript-eslint/ban-ts-comment
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Map\components\SmartAssistant.tsx
+  12:13  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  84:50  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Map\components\StatusOverlay.tsx
+  6:9   error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  8:21  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  9:20  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\Map\components\ZoneDetailsSheet.tsx
+  6:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  7:22  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\screens\WaitTimesScreen.tsx
+  37:1  error  Function 'getZoneCategory' has a complexity of 19. Maximum allowed is 10  complexity
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\services\firebase\initHelper.ts
+  71:9  warning  Unexpected console statement  no-console
+  77:9  warning  Unexpected console statement  no-console
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\services\firebase\realtimeListeners.ts
+  20:5  warning  Unexpected console statement  no-console
+  38:5  warning  Unexpected console statement  no-console
+  51:5  warning  Unexpected console statement  no-console
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\services\indoorNavigationService.ts
+   63:7  warning  Unexpected console statement  no-console
+  105:9  warning  Unexpected console statement  no-console
+  137:7  warning  Unexpected console statement  no-console
+  176:7  warning  Unexpected console statement  no-console
+  208:9  warning  Unexpected console statement  no-console
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\services\security\auditLogger.ts
+   92:7  warning  Unexpected console statement  no-console
+  286:7  warning  Unexpected console statement  no-console
+  288:7  warning  Unexpected console statement  no-console
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\services\security\secureApiClient.ts
+   92:13  warning  Unexpected console statement  no-console
+  160:7   warning  Unexpected console statement  no-console
+  172:7   warning  Unexpected console statement  no-console
+  184:7   warning  Unexpected console statement  no-console
+  196:7   warning  Unexpected console statement  no-console
+  219:7   warning  Unexpected console statement  no-console
+  234:7   warning  Unexpected console statement  no-console
+
+C:\crowza\venue-experience-platform\apps\attendee-mobile\src\utils\advancedRouting.ts
+  124:11  error  Method 'findPath' has a complexity of 17. Maximum allowed is 10        complexity
+  256:1   error  Function 'getDirection' has a complexity of 15. Maximum allowed is 10  complexity
+
+✖ 60 problems (38 errors, 22 warnings)
+
+npm error Lifecycle script `lint` failed with error:
+npm error code 1
+npm error path C:\crowza\venue-experience-platform\apps\attendee-mobile
+npm error workspace @venue/attendee-mobile@1.0.0
+npm error location C:\crowza\venue-experience-platform\apps\attendee-mobile
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c eslint src

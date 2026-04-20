@@ -1,0 +1,13 @@
+
+> @venue/attendee-mobile@1.0.0 test
+> jest --passWithNoTests
+
+PASS src/tests/smoke.test.tsx
+  smoke test
+    √ should render simple component correctly (203 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       1 passed, 1 total
+Snapshots:   0 total
+Time:        1.143 s, estimated 2 s
+Ran all test suites.
